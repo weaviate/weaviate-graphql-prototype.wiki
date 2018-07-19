@@ -1,4 +1,4 @@
-The GraphQL API can be queried on introspection, where the schema structure and definitions will be returned as a result. The following query results in a full introspection:
+The GraphQL API can be queried on introspection, where the schema structure and definitions will be returned as a result. The following query results in a full introspection, returned in JSON format:
 
 ```graphql
 {
