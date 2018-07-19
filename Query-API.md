@@ -182,11 +182,11 @@ The same filters as the converted fetch can be used to filter the data. The foll
 {
   Local{
     MetaFetch{
-      Generics(_filter:{
-		EQ: [{
-		  path: ["Things", "City", "inCountry", "Country", "name"],
-		  value: "Netherlands"
-		}]
+      Generics(_filters:{
+        EQ: [{
+          path: ["Things", "City", "inCountry", "Country", "name"],
+          value: "Netherlands"
+        }]
       }){
         Things{
           City{
