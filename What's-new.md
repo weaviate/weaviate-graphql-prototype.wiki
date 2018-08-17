@@ -11,4 +11,4 @@ Local
 - 'pointer' in the MetaFetches is (maybe) temporarily removed
 
 Network
-- The Network query design, inspired by https://github.com/bobvanluijt/weaviate-graphql-prototype/issues/21, but actual design differs a lot. Will create documentation, mocked results and examples ASAP!
+- The Network query design, inspired by [this issue](https://github.com/bobvanluijt/weaviate-graphql-prototype/issues/21), but actual design differs a lot. Will create documentation, mocked results and examples ASAP!
