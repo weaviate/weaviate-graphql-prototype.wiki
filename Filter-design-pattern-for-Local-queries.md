@@ -90,13 +90,14 @@ The following 'rules' for using the 'where' filter apply:
 }
 ```
 
-Without operator at the highest level:
+Without operator 'And' or 'Or' at the highest level:
 
 ```graphql
 {
   Local{
     Get(where:{
-      path: <operator>,
+      path: [<path>],
+      operator: <operator>
       value<Type>: <value>
       }
     })
