@@ -84,7 +84,7 @@ The following 'rules' for using the 'where' filter apply:
         path: [<path>],
         operator: <operator>
         value<Type>: <value>
-      }
+      }]
     })
   }
 }
