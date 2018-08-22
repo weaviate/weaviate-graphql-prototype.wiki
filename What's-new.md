@@ -8,7 +8,7 @@ Local
   - The underscores are removed from the arguments 
   - 'MetaFetch' has no longer the subfield 'Generics', but goes directly to 'Things' and 'Actions'
   - 'counter' in 'MetaFetch' is now 'count'
-- 'pointer' in the MetaFetches is (maybe) temporarily removed
+- 'pointer' in the MetaFetches is (maybe temporarily) removed
 
 Network
 - The Network query design, inspired by [this issue](https://github.com/bobvanluijt/weaviate-graphql-prototype/issues/21), but actual design differs a lot. Will create documentation, mocked results and examples ASAP!
