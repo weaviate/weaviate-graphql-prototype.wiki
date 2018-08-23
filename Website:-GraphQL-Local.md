@@ -15,7 +15,7 @@ Querying a local Weaviate implies that the client is aware of the data schemas i
 
 Data for Weaviate is devided into Things and Actions, this distinction is also made in the query structure. 
 
-```
+```graphql
 {
   Local{
     Get{
@@ -31,7 +31,7 @@ Data for Weaviate is devided into Things and Actions, this distinction is also m
 ```
 
 Where `Things` and `Actions` split further down in the following object structure:
-```
+```graphql
 {
   <Class>{
     <property>
