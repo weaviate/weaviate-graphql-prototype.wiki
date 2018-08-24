@@ -20,7 +20,6 @@
     * [MetaAirline](#metaairline)
     * [MetaAirlineMetaObj](#metaairlinemetaobj)
     * [MetaAirlinebasedInObj](#metaairlinebasedinobj)
-    * [MetaAirlinebasedInPointingObj](#metaairlinebasedinpointingobj)
     * [MetaAirlinecodeObj](#metaairlinecodeobj)
     * [MetaAirlinecodeTopOccurrencesObj](#metaairlinecodetopoccurrencesobj)
     * [MetaAirlinehasNumberOfPlanesObj](#metaairlinehasnumberofplanesobj)
@@ -31,24 +30,18 @@
     * [MetaAirportcodeObj](#metaairportcodeobj)
     * [MetaAirportcodeTopOccurrencesObj](#metaairportcodetopoccurrencesobj)
     * [MetaAirportinCityObj](#metaairportincityobj)
-    * [MetaAirportinCityPointingObj](#metaairportincitypointingobj)
     * [MetaAirportnameObj](#metaairportnameobj)
     * [MetaAirportnameTopOccurrencesObj](#metaairportnametopoccurrencesobj)
     * [MetaBuyAction](#metabuyaction)
     * [MetaBuyActionMetaObj](#metabuyactionmetaobj)
     * [MetaBuyActionbuyerObj](#metabuyactionbuyerobj)
-    * [MetaBuyActionbuyerPointingObj](#metabuyactionbuyerpointingobj)
-    * [MetaBuyActionbuyerTopOccurrencesObj](#metabuyactionbuyertopoccurrencesobj)
     * [MetaBuyActionpriceObj](#metabuyactionpriceobj)
     * [MetaBuyActionsellerObj](#metabuyactionsellerobj)
-    * [MetaBuyActionsellerPointingObj](#metabuyactionsellerpointingobj)
-    * [MetaBuyActionsellerTopOccurrencesObj](#metabuyactionsellertopoccurrencesobj)
     * [MetaCity](#metacity)
     * [MetaCityMetaObj](#metacitymetaobj)
     * [MetaCitycoordinatesObj](#metacitycoordinatesobj)
     * [MetaCitycoordinatesTopOccurrencesObj](#metacitycoordinatestopoccurrencesobj)
     * [MetaCityinCountryObj](#metacityincountryobj)
-    * [MetaCityinCountryPointingObj](#metacityincountrypointingobj)
     * [MetaCityisCapitalObj](#metacityiscapitalobj)
     * [MetaCitynameObj](#metacitynameobj)
     * [MetaCitynameTopOccurrencesObj](#metacitynametopoccurrencesobj)
@@ -61,13 +54,10 @@
     * [MetaFlight](#metaflight)
     * [MetaFlightMetaObj](#metaflightmetaobj)
     * [MetaFlightaircraftObj](#metaflightaircraftobj)
-    * [MetaFlightaircraftPointingObj](#metaflightaircraftpointingobj)
     * [MetaFlightarrivalAirportObj](#metaflightarrivalairportobj)
-    * [MetaFlightarrivalAirportPointingObj](#metaflightarrivalairportpointingobj)
     * [MetaFlightdateObj](#metaflightdateobj)
     * [MetaFlightdateTopOccurrencesObj](#metaflightdatetopoccurrencesobj)
     * [MetaFlightdepartureAirportObj](#metaflightdepartureairportobj)
-    * [MetaFlightdepartureAirportPointingObj](#metaflightdepartureairportpointingobj)
     * [MetaFlightestimatedFlightDurationObj](#metaflightestimatedflightdurationobj)
     * [MetaFlightflightNumberObj](#metaflightflightnumberobj)
     * [MetaFlightflightNumberTopOccurrencesObj](#metaflightflightnumbertopoccurrencesobj)
@@ -78,19 +68,15 @@
     * [MetaPersonbirthdayObj](#metapersonbirthdayobj)
     * [MetaPersonbirthdayTopOccurrencesObj](#metapersonbirthdaytopoccurrencesobj)
     * [MetaPersonlivesInObj](#metapersonlivesinobj)
-    * [MetaPersonlivesInPointingObj](#metapersonlivesinpointingobj)
     * [MetaPersonnameObj](#metapersonnameobj)
     * [MetaPersonnameTopOccurrencesObj](#metapersonnametopoccurrencesobj)
     * [MetaPersonnationalityObj](#metapersonnationalityobj)
-    * [MetaPersonnationalityPointingObj](#metapersonnationalitypointingobj)
     * [MetaPlane](#metaplane)
     * [MetaPlaneMetaObj](#metaplanemetaobj)
     * [MetaPlaneaircraftObj](#metaplaneaircraftobj)
-    * [MetaPlaneaircraftPointingObj](#metaplaneaircraftpointingobj)
     * [MetaPlanecodeObj](#metaplanecodeobj)
     * [MetaPlanecodeTopOccurrencesObj](#metaplanecodetopoccurrencesobj)
     * [MetaPlaneofAirlineObj](#metaplaneofairlineobj)
-    * [MetaPlaneofAirlinePointingObj](#metaplaneofairlinepointingobj)
     * [Person](#person)
     * [Plane](#plane)
     * [WeaviateLocalGetActionsObj](#weaviatelocalgetactionsobj)
@@ -101,13 +87,13 @@
     * [WeaviateLocalGetThingsObj](#weaviatelocalgetthingsobj)
     * [WeaviateLocalObj](#weaviatelocalobj)
     * [WeaviateNetworkFetchActionsObj](#weaviatenetworkfetchactionsobj)
-    * [WeaviateNetworkFetchMetaActionsObj](#weaviatenetworkfetchmetaactionsobj)
-    * [WeaviateNetworkFetchMetaBeaconObj](#weaviatenetworkfetchmetabeaconobj)
-    * [WeaviateNetworkFetchMetaObj](#weaviatenetworkfetchmetaobj)
-    * [WeaviateNetworkFetchMetaPropertiesObj](#weaviatenetworkfetchmetapropertiesobj)
-    * [WeaviateNetworkFetchMetaThingsObj](#weaviatenetworkfetchmetathingsobj)
     * [WeaviateNetworkFetchObj](#weaviatenetworkfetchobj)
     * [WeaviateNetworkFetchThingsObj](#weaviatenetworkfetchthingsobj)
+    * [WeaviateNetworkIntrospectActionsObj](#weaviatenetworkintrospectactionsobj)
+    * [WeaviateNetworkIntrospectBeaconObj](#weaviatenetworkintrospectbeaconobj)
+    * [WeaviateNetworkIntrospectObj](#weaviatenetworkintrospectobj)
+    * [WeaviateNetworkIntrospectPropertiesObj](#weaviatenetworkintrospectpropertiesobj)
+    * [WeaviateNetworkIntrospectThingsObj](#weaviatenetworkintrospectthingsobj)
     * [WeaviateNetworkObj](#weaviatenetworkobj)
   * [Enums](#enums)
     * [WhereOperatorEnum](#whereoperatorenum)
@@ -137,7 +123,7 @@ Location of the root query
 <td valign="top"><a href="#weaviatelocalobj">WeaviateLocalObj</a></td>
 <td>
 
-Locate on the local Weaviate
+Query a local Weaviate instance
 
 </td>
 </tr>
@@ -146,7 +132,7 @@ Locate on the local Weaviate
 <td valign="top"><a href="#weaviatenetworkobj">WeaviateNetworkObj</a></td>
 <td>
 
-Locate on the Weaviate network
+Query a Weaviate network
 
 </td>
 </tr>
@@ -347,15 +333,6 @@ uuid of the thing given by the local Weaviate instance
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>seller</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The seller of the thing
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>Seller</strong></td>
 <td valign="top"><a href="#buyactionsellerobj">BuyActionSellerObj</a></td>
 <td>
@@ -370,15 +347,6 @@ The seller of the thing
 <td>
 
 The offer price of a product
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>buyer</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The buyer of the good
 
 </td>
 </tr>
@@ -626,7 +594,7 @@ The kind of aircraft (e.g., "Boeing 747")
 <td valign="top"><a href="#metaaircraftmetaobj">MetaAircraftMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -653,7 +621,7 @@ Meta information about the property "numberOfSeats"
 
 ### MetaAircraftMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -666,25 +634,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaAircraftnameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -708,14 +671,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -729,20 +687,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -750,6 +708,8 @@ define the amount of values to skip
 </table>
 
 ### MetaAircraftnameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -775,7 +735,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -784,7 +744,7 @@ number of occurrence
 
 ### MetaAircraftnumberOfSeatsObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -808,14 +768,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -824,7 +779,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -833,7 +788,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -842,7 +797,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -851,7 +806,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -877,7 +832,7 @@ An organization that provides flights for passengers
 <td valign="top"><a href="#metaairlinemetaobj">MetaAirlineMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -922,7 +877,7 @@ Meta information about the property "hasNumberOfPlanes"
 
 ### MetaAirlineMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -935,25 +890,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaAirlinebasedInObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -977,58 +927,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaairlinebasedinpointingobj">MetaAirlinebasedInPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaAirlinebasedInPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -1037,7 +947,7 @@ how many other classes the class is pointing from
 
 ### MetaAirlinecodeObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1061,14 +971,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1082,20 +987,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -1103,6 +1008,8 @@ define the amount of values to skip
 </table>
 
 ### MetaAirlinecodeTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -1128,7 +1035,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -1137,7 +1044,7 @@ number of occurrence
 
 ### MetaAirlinehasNumberOfPlanesObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1161,14 +1068,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1177,7 +1079,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -1186,7 +1088,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -1195,7 +1097,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -1204,7 +1106,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -1213,7 +1115,7 @@ sum of values of found instances
 
 ### MetaAirlinenameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1237,14 +1139,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1258,20 +1155,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -1279,6 +1176,8 @@ define the amount of values to skip
 </table>
 
 ### MetaAirlinenameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -1304,7 +1203,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -1330,7 +1229,7 @@ An airport
 <td valign="top"><a href="#metaairportmetaobj">MetaAirportMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -1366,7 +1265,7 @@ Meta information about the property "name"
 
 ### MetaAirportMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -1379,25 +1278,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaAirportcodeObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1421,14 +1315,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1442,20 +1331,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -1463,6 +1352,8 @@ define the amount of values to skip
 </table>
 
 ### MetaAirportcodeTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -1488,7 +1379,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -1497,7 +1388,7 @@ number of occurrence
 
 ### MetaAirportinCityObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1521,58 +1412,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaairportincitypointingobj">MetaAirportinCityPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaAirportinCityPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -1581,7 +1432,7 @@ how many other classes the class is pointing from
 
 ### MetaAirportnameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1605,14 +1456,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1626,20 +1472,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -1647,6 +1493,8 @@ define the amount of values to skip
 </table>
 
 ### MetaAirportnameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -1672,7 +1520,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -1698,7 +1546,7 @@ An agent buys an object, product, or service from a seller for a price.
 <td valign="top"><a href="#metabuyactionmetaobj">MetaBuyActionMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -1734,7 +1582,7 @@ Meta information about the property "buyer"
 
 ### MetaBuyActionMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -1747,25 +1595,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaBuyActionbuyerObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1789,118 +1632,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>topOccurrences</strong></td>
-<td valign="top">[<a href="#metabuyactionbuyertopoccurrencesobj">MetaBuyActionbuyerTopOccurrencesObj</a>]</td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-most frequent property values
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">limit</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metabuyactionbuyerpointingobj">MetaBuyActionbuyerPointingObj</a></td>
-<td>
-
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaBuyActionbuyerPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaBuyActionbuyerTopOccurrencesObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>value</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-property value of the most frequent properties
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>occurs</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-number of occurrence
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -1909,7 +1652,7 @@ number of occurrence
 
 ### MetaBuyActionpriceObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -1933,14 +1676,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -1949,7 +1687,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -1958,7 +1696,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -1967,7 +1705,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -1976,7 +1714,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -1985,7 +1723,7 @@ sum of values of found instances
 
 ### MetaBuyActionsellerObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2009,118 +1747,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>topOccurrences</strong></td>
-<td valign="top">[<a href="#metabuyactionsellertopoccurrencesobj">MetaBuyActionsellerTopOccurrencesObj</a>]</td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-most frequent property values
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">limit</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metabuyactionsellerpointingobj">MetaBuyActionsellerPointingObj</a></td>
-<td>
-
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaBuyActionsellerPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaBuyActionsellerTopOccurrencesObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>value</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-property value of the most frequent properties
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>occurs</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-number of occurrence
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -2146,7 +1784,7 @@ A city, place or town
 <td valign="top"><a href="#metacitymetaobj">MetaCityMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -2200,7 +1838,7 @@ Meta information about the property "isCapital"
 
 ### MetaCityMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -2213,25 +1851,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaCitycoordinatesObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2255,14 +1888,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2276,20 +1904,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -2297,6 +1925,8 @@ define the amount of values to skip
 </table>
 
 ### MetaCitycoordinatesTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -2322,7 +1952,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -2331,7 +1961,7 @@ number of occurrence
 
 ### MetaCityinCountryObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2355,58 +1985,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metacityincountrypointingobj">MetaCityinCountryPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaCityinCountryPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -2415,7 +2005,7 @@ how many other classes the class is pointing from
 
 ### MetaCityisCapitalObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2439,14 +2029,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2455,7 +2040,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-total amount of boolean value is true
+total amount of boolean value is true in the dataset for this property
 
 </td>
 </tr>
@@ -2469,7 +2054,7 @@ total amount of boolean value is true
 
 ### MetaCitynameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2493,14 +2078,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2514,20 +2094,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -2535,6 +2115,8 @@ define the amount of values to skip
 </table>
 
 ### MetaCitynameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -2560,7 +2142,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -2569,7 +2151,7 @@ number of occurrence
 
 ### MetaCitypopulationObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2593,14 +2175,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2609,7 +2186,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -2618,7 +2195,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -2627,7 +2204,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -2636,7 +2213,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -2662,7 +2239,7 @@ Country
 <td valign="top"><a href="#metacountrymetaobj">MetaCountryMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -2689,7 +2266,7 @@ Meta information about the property "population"
 
 ### MetaCountryMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -2702,25 +2279,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaCountrynameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2744,14 +2316,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2765,20 +2332,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -2786,6 +2353,8 @@ define the amount of values to skip
 </table>
 
 ### MetaCountrynameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -2811,7 +2380,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -2820,7 +2389,7 @@ number of occurrence
 
 ### MetaCountrypopulationObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -2844,14 +2413,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -2860,7 +2424,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -2869,7 +2433,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -2878,7 +2442,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -2887,7 +2451,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -2913,7 +2477,7 @@ An airline flight
 <td valign="top"><a href="#metaflightmetaobj">MetaFlightMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -2994,7 +2558,7 @@ Meta information about the property "isDelayed"
 
 ### MetaFlightMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -3007,25 +2571,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaFlightaircraftObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3049,58 +2608,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaflightaircraftpointingobj">MetaFlightaircraftPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaFlightaircraftPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -3109,7 +2628,7 @@ how many other classes the class is pointing from
 
 ### MetaFlightarrivalAirportObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3133,58 +2652,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaflightarrivalairportpointingobj">MetaFlightarrivalAirportPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaFlightarrivalAirportPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -3193,7 +2672,7 @@ how many other classes the class is pointing from
 
 ### MetaFlightdateObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3217,14 +2696,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3238,20 +2712,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -3259,6 +2733,8 @@ define the amount of values to skip
 </table>
 
 ### MetaFlightdateTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -3284,7 +2760,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -3293,7 +2769,7 @@ number of occurrence
 
 ### MetaFlightdepartureAirportObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3317,58 +2793,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaflightdepartureairportpointingobj">MetaFlightdepartureAirportPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaFlightdepartureAirportPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -3377,7 +2813,7 @@ how many other classes the class is pointing from
 
 ### MetaFlightestimatedFlightDurationObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3401,14 +2837,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3417,7 +2848,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -3426,7 +2857,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -3435,7 +2866,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -3444,7 +2875,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -3453,7 +2884,7 @@ sum of values of found instances
 
 ### MetaFlightflightNumberObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3477,14 +2908,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3498,20 +2924,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -3519,6 +2945,8 @@ define the amount of values to skip
 </table>
 
 ### MetaFlightflightNumberTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -3544,7 +2972,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -3553,7 +2981,7 @@ number of occurrence
 
 ### MetaFlightisDelayedObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3577,14 +3005,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3593,7 +3016,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-total amount of boolean value is true
+total amount of boolean value is true in the dataset for this property
 
 </td>
 </tr>
@@ -3607,7 +3030,7 @@ total amount of boolean value is true
 
 ### MetaFlightnumberOfPassengersObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3631,14 +3054,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3647,7 +3065,7 @@ The kind or suggested format based on the contextionary attached to the property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-path from the root Thing or Action until class property
+Lowest value found in the dataset for this property
 
 </td>
 </tr>
@@ -3656,7 +3074,7 @@ path from the root Thing or Action until class property
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Lowest value occurrence
+Highest value found in the dataset for this property
 
 </td>
 </tr>
@@ -3665,7 +3083,7 @@ Lowest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-Highest value occurrence
+Average value found in the dataset for this property
 
 </td>
 </tr>
@@ -3674,7 +3092,7 @@ Highest value occurrence
 <td valign="top"><a href="#float">Float</a></td>
 <td>
 
-sum of values of found instances
+sum of values found in the dataset for this property
 
 </td>
 </tr>
@@ -3700,7 +3118,7 @@ Person
 <td valign="top"><a href="#metapersonmetaobj">MetaPersonMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -3745,7 +3163,7 @@ Meta information about the property "nationality"
 
 ### MetaPersonMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -3758,25 +3176,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaPersonbirthdayObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3800,14 +3213,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -3821,20 +3229,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -3842,6 +3250,8 @@ define the amount of values to skip
 </table>
 
 ### MetaPersonbirthdayTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -3867,7 +3277,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -3876,7 +3286,7 @@ number of occurrence
 
 ### MetaPersonlivesInObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3900,58 +3310,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metapersonlivesinpointingobj">MetaPersonlivesInPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaPersonlivesInPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -3960,7 +3330,7 @@ how many other classes the class is pointing from
 
 ### MetaPersonnameObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -3984,14 +3354,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -4005,20 +3370,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4026,6 +3391,8 @@ define the amount of values to skip
 </table>
 
 ### MetaPersonnameTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -4051,7 +3418,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -4060,7 +3427,7 @@ number of occurrence
 
 ### MetaPersonnationalityObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -4084,58 +3451,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metapersonnationalitypointingobj">MetaPersonnationalityPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaPersonnationalityPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -4161,7 +3488,7 @@ An airplane
 <td valign="top"><a href="#metaplanemetaobj">MetaPlaneMetaObj</a></td>
 <td>
 
-meta information about class object
+Meta information about a class object and its (filtered) objects
 
 </td>
 </tr>
@@ -4197,7 +3524,7 @@ Meta information about the property "ofAirline"
 
 ### MetaPlaneMetaObj
 
-meta information about class object
+Object of the meta information about a class object and ts (filteered) objects
 
 <table>
 <thead>
@@ -4210,25 +3537,20 @@ meta information about class object
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td>
-
-The kind or suggested format based on the contextionary attached to the class.
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
+<td>
+
+how many class instances are there
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### MetaPlaneaircraftObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -4252,58 +3574,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaplaneaircraftpointingobj">MetaPlaneaircraftPointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaPlaneaircraftPointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -4312,7 +3594,7 @@ how many other classes the class is pointing from
 
 ### MetaPlanecodeObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -4336,14 +3618,9 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
@@ -4357,20 +3634,20 @@ most frequent property values
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">first</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">skip</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4378,6 +3655,8 @@ define the amount of values to skip
 </table>
 
 ### MetaPlanecodeTopOccurrencesObj
+
+object for most frequent property values
 
 <table>
 <thead>
@@ -4403,7 +3682,7 @@ property value of the most frequent properties
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-number of occurrence
+number of occurrence of this property value
 
 </td>
 </tr>
@@ -4412,7 +3691,7 @@ number of occurrence
 
 ### MetaPlaneofAirlineObj
 
-Property meta information
+Object for property meta information
 
 <table>
 <thead>
@@ -4436,58 +3715,18 @@ datatype of the property
 <tr>
 <td colspan="2" valign="top"><strong>count</strong></td>
 <td valign="top"><a href="#int">Int</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>kind</strong></td>
-<td valign="top"><a href="#string">String</a></td>
 <td>
 
-The kind or suggested format based on the contextionary attached to the property.
+total amount of found instances
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>pointing</strong></td>
-<td valign="top"><a href="#metaplaneofairlinepointingobj">MetaPlaneofAirlinePointingObj</a></td>
+<td colspan="2" valign="top"><strong>pointingTo</strong></td>
+<td valign="top">[<a href="#string">String</a>]</td>
 <td>
 
-pointing to and from how many other things
-
-</td>
-</tr>
-</tbody>
-</table>
-
-### MetaPlaneofAirlinePointingObj
-
-pointing to and from how many other things
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>to</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing to
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>from</strong></td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-how many other classes the class is pointing from
+to which other classes the object property is pointing to
 
 </td>
 </tr>
@@ -4611,6 +3850,8 @@ Airline the plane is owned by
 
 ### WeaviateLocalGetActionsObj
 
+Type of Actions i.e. Actions classes to Get on the Local Weaviate
+
 <table>
 <thead>
 <tr>
@@ -4631,29 +3872,20 @@ An airline flight
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4667,29 +3899,20 @@ An agent buys an object, product, or service from a seller for a price.
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4697,6 +3920,8 @@ define the amount of values to skip
 </table>
 
 ### WeaviateLocalGetMetaActionsObj
+
+Type of Actions i.e. Actions classes to GetMeta information of on the Local Weaviate
 
 <table>
 <thead>
@@ -4718,29 +3943,20 @@ An airline flight
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4754,29 +3970,20 @@ An agent buys an object, product, or service from a seller for a price.
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4784,6 +3991,8 @@ define the amount of values to skip
 </table>
 
 ### WeaviateLocalGetMetaObj
+
+Type of meta function to get meta information
 
 <table>
 <thead>
@@ -4798,22 +4007,20 @@ define the amount of values to skip
 <tr>
 <td colspan="2" valign="top"><strong>Things</strong></td>
 <td valign="top"><a href="#weaviatelocalgetmetathingsobj">WeaviateLocalGetMetaThingsObj</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">maxArraySize</td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>
+
+Get Meta information about Things on the Local Weaviate
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>Actions</strong></td>
 <td valign="top"><a href="#weaviatelocalgetmetaactionsobj">WeaviateLocalGetMetaActionsObj</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">maxArraySize</td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>
+
+Get Meta information about Actions on the Local Weaviate
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -4840,29 +4047,20 @@ A city, place or town
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4876,29 +4074,20 @@ Person
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4912,29 +4101,20 @@ Country
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4948,29 +4128,20 @@ An airport
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -4984,29 +4155,20 @@ An organization that provides flights for passengers
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5020,29 +4182,20 @@ An airplane
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5056,29 +4209,20 @@ The kind of aircraft (e.g., "Boeing 747")
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5086,6 +4230,8 @@ define the amount of values to skip
 </table>
 
 ### WeaviateLocalGetObj
+
+Type of Get function to get Things on the Local Weaviate
 
 <table>
 <thead>
@@ -5100,17 +4246,27 @@ define the amount of values to skip
 <tr>
 <td colspan="2" valign="top"><strong>Things</strong></td>
 <td valign="top"><a href="#weaviatelocalgetthingsobj">WeaviateLocalGetThingsObj</a></td>
-<td></td>
+<td>
+
+Get Things on the Local Weaviate
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>Actions</strong></td>
 <td valign="top"><a href="#weaviatelocalgetactionsobj">WeaviateLocalGetActionsObj</a></td>
-<td></td>
+<td>
+
+Get Actions on the Local Weaviate
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### WeaviateLocalGetThingsObj
+
+Type of Things i.e. Things classes on the Local Weaviate
 
 <table>
 <thead>
@@ -5132,29 +4288,20 @@ A city, place or town
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5168,29 +4315,20 @@ Person
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5204,29 +4342,20 @@ Country
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5240,29 +4369,20 @@ An airport
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5276,29 +4396,20 @@ An organization that provides flights for passengers
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5312,29 +4423,20 @@ An airplane
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5348,29 +4450,20 @@ The kind of aircraft (e.g., "Boeing 747")
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">certainty</td>
-<td valign="top"><a href="#float">Float</a></td>
+<td colspan="2" align="right" valign="top">first</td>
+<td valign="top"><a href="#int">Int</a></td>
 <td>
 
-How certain about these values?
+Pagination option, show the first x results
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">limit</td>
+<td colspan="2" align="right" valign="top">after</td>
 <td valign="top"><a href="#int">Int</a></td>
 <td>
 
-define the max returned values.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">skip</td>
-<td valign="top"><a href="#int">Int</a></td>
-<td>
-
-define the amount of values to skip
+Pagination option, show the results after the first x results
 
 </td>
 </tr>
@@ -5379,7 +4472,7 @@ define the amount of values to skip
 
 ### WeaviateLocalObj
 
-Type of fetch on the internal Weaviate
+Type of query on the local Weaviate
 
 <table>
 <thead>
@@ -5394,27 +4487,45 @@ Type of fetch on the internal Weaviate
 <tr>
 <td colspan="2" valign="top"><strong>Get</strong></td>
 <td valign="top"><a href="#weaviatelocalgetobj">WeaviateLocalGetObj</a></td>
-<td></td>
+<td>
+
+Get Things or Actions on the local weaviate
+
+</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">where</td>
 <td valign="top"><a href="#weaviatelocalgetwhereinpobj">WeaviateLocalGetWhereInpObj</a></td>
-<td></td>
+<td>
+
+Filter options for the Get search, to convert the data to the filter input
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>GetMeta</strong></td>
 <td valign="top"><a href="#weaviatelocalgetmetaobj">WeaviateLocalGetMetaObj</a></td>
-<td></td>
+<td>
+
+Query to Get Meta information about the data in the local Weaviate instance
+
+</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">where</td>
 <td valign="top"><a href="#weaviatelocalgetmetawhereinpobj">WeaviateLocalGetMetaWhereInpObj</a></td>
-<td></td>
+<td>
+
+Filter options for the GetMeta search, to convert the data to the filter input
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### WeaviateNetworkFetchActionsObj
+
+Type of Actions i.e. classes to fetch on the network
 
 <table>
 <thead>
@@ -5429,177 +4540,27 @@ Type of fetch on the internal Weaviate
 <tr>
 <td colspan="2" valign="top"><strong>beacon</strong></td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>
+
+Beacon as an Action result found in the Network
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>certainty</strong></td>
 <td valign="top"><a href="#float">Float</a></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+<td>
 
-### WeaviateNetworkFetchMetaActionsObj
+Certainty of beacon result found in the Network has expected ontology characterisics
 
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>className</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>certainty</strong></td>
-<td valign="top"><a href="#float">Float</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>properties</strong></td>
-<td valign="top">[<a href="#weaviatenetworkfetchmetapropertiesobj">WeaviateNetworkFetchMetaPropertiesObj</a>]</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-### WeaviateNetworkFetchMetaBeaconObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>className</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>certainty</strong></td>
-<td valign="top"><a href="#float">Float</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>properties</strong></td>
-<td valign="top">[<a href="#weaviatenetworkfetchmetapropertiesobj">WeaviateNetworkFetchMetaPropertiesObj</a>]</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-### WeaviateNetworkFetchMetaObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>Things</strong></td>
-<td valign="top">[<a href="#weaviatenetworkfetchmetathingsobj">WeaviateNetworkFetchMetaThingsObj</a>]</td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">where</td>
-<td valign="top">[<a href="#weaviatenetworkintrospectwhereinpobj">WeaviateNetworkIntrospectWhereInpObj</a>]</td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>Actions</strong></td>
-<td valign="top"><a href="#weaviatenetworkfetchmetaactionsobj">WeaviateNetworkFetchMetaActionsObj</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">where</td>
-<td valign="top">[<a href="#weaviatenetworkintrospectwhereinpobj">WeaviateNetworkIntrospectWhereInpObj</a>]</td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>Beacon</strong></td>
-<td valign="top"><a href="#weaviatenetworkfetchmetabeaconobj">WeaviateNetworkFetchMetaBeaconObj</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" align="right" valign="top">id</td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-### WeaviateNetworkFetchMetaPropertiesObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>propertyName</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>certainty</strong></td>
-<td valign="top"><a href="#float">Float</a></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-### WeaviateNetworkFetchMetaThingsObj
-
-<table>
-<thead>
-<tr>
-<th align="left">Field</th>
-<th align="right">Argument</th>
-<th align="left">Type</th>
-<th align="left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="2" valign="top"><strong>className</strong></td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>certainty</strong></td>
-<td valign="top"><a href="#float">Float</a></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><strong>properties</strong></td>
-<td valign="top">[<a href="#weaviatenetworkfetchmetapropertiesobj">WeaviateNetworkFetchMetaPropertiesObj</a>]</td>
-<td></td>
+</td>
 </tr>
 </tbody>
 </table>
 
 ### WeaviateNetworkFetchObj
+
+Type of network fetch: e.g. Things, Actions
 
 <table>
 <thead>
@@ -5614,7 +4575,11 @@ Type of fetch on the internal Weaviate
 <tr>
 <td colspan="2" valign="top"><strong>Things</strong></td>
 <td valign="top">[<a href="#weaviatenetworkfetchthingsobj">WeaviateNetworkFetchThingsObj</a>]</td>
-<td></td>
+<td>
+
+Things to fetch on the network
+
+</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">where</td>
@@ -5624,7 +4589,11 @@ Type of fetch on the internal Weaviate
 <tr>
 <td colspan="2" valign="top"><strong>Actions</strong></td>
 <td valign="top">[<a href="#weaviatenetworkfetchactionsobj">WeaviateNetworkFetchActionsObj</a>]</td>
-<td></td>
+<td>
+
+Actions to fetch on the network
+
+</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">where</td>
@@ -5635,6 +4604,8 @@ Type of fetch on the internal Weaviate
 </table>
 
 ### WeaviateNetworkFetchThingsObj
+
+Type of Things i.e. classes to fetch on the network
 
 <table>
 <thead>
@@ -5649,19 +4620,253 @@ Type of fetch on the internal Weaviate
 <tr>
 <td colspan="2" valign="top"><strong>beacon</strong></td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>
+
+Beacon as a Thing result found in the Network
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>certainty</strong></td>
 <td valign="top"><a href="#float">Float</a></td>
+<td>
+
+Certainty of beacon result found in the Network has expected ontology characterisics
+
+</td>
+</tr>
+</tbody>
+</table>
+
+### WeaviateNetworkIntrospectActionsObj
+
+Object for which Actions to introspect in the network
+
+<table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="right">Argument</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" valign="top"><strong>className</strong></td>
+<td valign="top"><a href="#string">String</a></td>
+<td>
+
+to filter on which class name
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>certainty</strong></td>
+<td valign="top"><a href="#float">Float</a></td>
+<td>
+
+to filter with which certainty from 0-1
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>properties</strong></td>
+<td valign="top">[<a href="#weaviatenetworkintrospectpropertiesobj">WeaviateNetworkIntrospectPropertiesObj</a>]</td>
+<td>
+
+Which properties to filter on
+
+</td>
+</tr>
+</tbody>
+</table>
+
+### WeaviateNetworkIntrospectBeaconObj
+
+Object for which beacon to introspect in the network
+
+<table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="right">Argument</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" valign="top"><strong>className</strong></td>
+<td valign="top"><a href="#string">String</a></td>
+<td>
+
+to filter on which class name
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>certainty</strong></td>
+<td valign="top"><a href="#float">Float</a></td>
+<td>
+
+to filter with which certainty from 0-1
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>properties</strong></td>
+<td valign="top">[<a href="#weaviatenetworkintrospectpropertiesobj">WeaviateNetworkIntrospectPropertiesObj</a>]</td>
+<td>
+
+Which properties to filter on
+
+</td>
+</tr>
+</tbody>
+</table>
+
+### WeaviateNetworkIntrospectObj
+
+type of object to introspect in the network
+
+<table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="right">Argument</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" valign="top"><strong>Things</strong></td>
+<td valign="top">[<a href="#weaviatenetworkintrospectthingsobj">WeaviateNetworkIntrospectThingsObj</a>]</td>
+<td>
+
+Things to introspect in the network
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="right" valign="top">where</td>
+<td valign="top">[<a href="#weaviatenetworkintrospectwhereinpobj">WeaviateNetworkIntrospectWhereInpObj</a>]</td>
 <td></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>Actions</strong></td>
+<td valign="top"><a href="#weaviatenetworkintrospectactionsobj">WeaviateNetworkIntrospectActionsObj</a></td>
+<td>
+
+Actions to introspect in the network
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="right" valign="top">where</td>
+<td valign="top">[<a href="#weaviatenetworkintrospectwhereinpobj">WeaviateNetworkIntrospectWhereInpObj</a>]</td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>Beacon</strong></td>
+<td valign="top"><a href="#weaviatenetworkintrospectbeaconobj">WeaviateNetworkIntrospectBeaconObj</a></td>
+<td>
+
+Beacon to introspect in the network
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="right" valign="top">id</td>
+<td valign="top"><a href="#string">String</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+### WeaviateNetworkIntrospectPropertiesObj
+
+which properties to filter on
+
+<table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="right">Argument</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" valign="top"><strong>propertyName</strong></td>
+<td valign="top"><a href="#string">String</a></td>
+<td>
+
+Which property name to filter properties on
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>certainty</strong></td>
+<td valign="top"><a href="#float">Float</a></td>
+<td>
+
+With which certainty 0-1 to filter properties on
+
+</td>
+</tr>
+</tbody>
+</table>
+
+### WeaviateNetworkIntrospectThingsObj
+
+Object for which Things to introspect in the network
+
+<table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="right">Argument</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" valign="top"><strong>className</strong></td>
+<td valign="top"><a href="#string">String</a></td>
+<td>
+
+to filter on which class name
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>certainty</strong></td>
+<td valign="top"><a href="#float">Float</a></td>
+<td>
+
+to filter with which certainty from 0-1
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>properties</strong></td>
+<td valign="top">[<a href="#weaviatenetworkintrospectpropertiesobj">WeaviateNetworkIntrospectPropertiesObj</a>]</td>
+<td>
+
+Which properties to filter on
+
+</td>
 </tr>
 </tbody>
 </table>
 
 ### WeaviateNetworkObj
 
-Type of fetch on the Weaviate network
+Type of query on the Weaviate network
 
 <table>
 <thead>
@@ -5676,12 +4881,20 @@ Type of fetch on the Weaviate network
 <tr>
 <td colspan="2" valign="top"><strong>Fetch</strong></td>
 <td valign="top"><a href="#weaviatenetworkfetchobj">WeaviateNetworkFetchObj</a></td>
-<td></td>
+<td>
+
+Do a fuzzy search fetch to search Things or Actions on the network weaviate
+
+</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>Introspect</strong></td>
-<td valign="top"><a href="#weaviatenetworkfetchmetaobj">WeaviateNetworkFetchMetaObj</a></td>
-<td></td>
+<td valign="top"><a href="#weaviatenetworkintrospectobj">WeaviateNetworkIntrospectObj</a></td>
+<td>
+
+To fetch meta information about the ontology of Things or Actions on the network weaviate
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -5689,6 +4902,8 @@ Type of fetch on the Weaviate network
 ## Enums
 
 ### WhereOperatorEnum
+
+Enumeration object for the 'where' filter
 
 <table>
 <thead>
