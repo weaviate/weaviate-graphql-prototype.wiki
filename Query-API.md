@@ -126,40 +126,37 @@ The query below returns metadata of the nodes in the class `City`.
 ``` graphql
 {
   Local {
-    GetMeta {
+    GetMeta{
       Things {
         City {
-          meta {
+          meta{
             count
           }
-          name {
+          inCountry{
             type
             count
-            topOccurrences {
-              value
-              occurs
-            }
+            pointingTo
+          }
+          isCapital{
+            type
+            count
+            totalTrue
+            percentageTrue
           }
           population {
             type
+            count
             lowest
             highest
             average
-            count
             sum
           }
-          isCapital {
-            type
-            totalTrue
-            percentageTrue
-            count
-          }
-          inCountry {
+          name{
             type
             count
-            pointing {
-              to
-              from
+            topOccurrences(first:2){
+              value
+              occurs
             }
           }
         }
@@ -176,43 +173,40 @@ The same filters as the converted fetch can be used to filter the data. The foll
 {
   Local {
     GetMeta(where:{
-      operator: Equal,
-      path: ["Things", "City", "inCountry", "Country", "name"],
-      valueString:"Netherlands"
+      path: ["Things", "City", "inCountry", "name"],
+      operator: Equal
+      valueString: "Germany"
     }) {
       Things {
         City {
-          meta {
+          meta{
             count
           }
-          name {
+          inCountry{
             type
             count
-            topOccurrences {
-              value
-              occurs
-            }
+            pointingTo
+          }
+          isCapital{
+            type
+            count
+            totalTrue
+            percentageTrue
           }
           population {
             type
+            count
             lowest
             highest
             average
-            count
             sum
           }
-          isCapital {
-            type
-            totalTrue
-            percentageTrue
-            count
-          }
-          inCountry {
+          name{
             type
             count
-            pointing {
-              to
-              from
+            topOccurrences(first:2){
+              value
+              occurs
             }
           }
         }
@@ -220,7 +214,6 @@ The same filters as the converted fetch can be used to filter the data. The foll
     }
   }
 }
-
 ```
 
 ##### Pagination
@@ -233,7 +226,7 @@ Pagination allows to request a certain amount of Things or Actions at one query.
   Local{
     Get{
       Things{
-        City(limit:10, skip:2){
+        City(first:10, after:2){
           name
           population
           coordinates
