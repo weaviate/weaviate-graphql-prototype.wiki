@@ -9,6 +9,7 @@ Local
   - 'MetaFetch' has no longer the subfield 'Generics', but goes directly to 'Things' and 'Actions'
   - 'counter' in 'MetaFetch' is now 'count'
 - 'pointer' in the MetaFetches is (maybe temporarily) removed
+- New documentation on: https://github.com/bobvanluijt/weaviate-graphql-prototype/wiki/Website:-GraphQL-Local
 
 Network
-- The Network query design, inspired by [this issue](https://github.com/bobvanluijt/weaviate-graphql-prototype/issues/21), but actual design differs a lot. Will create documentation, mocked results and examples ASAP!
+- The Network query design, inspired by [this issue](https://github.com/bobvanluijt/weaviate-graphql-prototype/issues/21), but actual design differs a lot. Take a look at https://github.com/bobvanluijt/weaviate-graphql-prototype/wiki/Website:-GraphQL-Network for the documentation. There are no mocked results implemented yet.
