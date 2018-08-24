@@ -78,7 +78,7 @@ The query below returns information about all airports which lie in a city with 
 ```
 
 ##### Fetch Things in a converted way on a local Weaviate instance with arbitratry AND an OR filters
-Filter combinators `OR` and `AND` can be used to create an arbitrary logical combination of filter conditions. When multiple filters are written, but no `OR` or `AND` operator is specified, the filters will be applied and solved as an `AND` combination. 
+For the filter design, look [here](https://github.com/bobvanluijt/weaviate-graphql-prototype/wiki/Filter-design-pattern-for-Local-queries)
 The query below returns all cities where either (at least one of the following conditions should hold):
 - The population is between 1,000,000 and 10,000,000
 - The city is a capital
@@ -175,7 +175,7 @@ The same filters as the converted fetch can be used to filter the data. The foll
     GetMeta(where:{
       path: ["Things", "City", "inCountry", "name"],
       operator: Equal
-      valueString: "Germany"
+      valueString: "Netherlands"
     }) {
       Things {
         City {
@@ -217,9 +217,9 @@ The same filters as the converted fetch can be used to filter the data. The foll
 ```
 
 ##### Pagination
-Pagination allows to request a certain amount of Things or Actions at one query. The arguments `_limit` and `_skip` can be combined in the query for classes of Things and Actions, where
-- `limit` is an integer with the maximum amount of returned nodes.
-- `skip` is an integer representing how many nodes should be skipped in the returned data.
+Pagination allows to request a certain amount of Things or Actions at one query. The arguments `first` and `after` can be combined in the query for classes of Things and Actions, where
+- `first` is an integer with the maximum amount of returned nodes.
+- `after` is an integer representing how many nodes should be skipped in the returned data.
 
 ``` graphql
 {
