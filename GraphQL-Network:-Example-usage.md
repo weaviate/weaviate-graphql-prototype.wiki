@@ -11,7 +11,7 @@ For this example, we use the prototype's demo dataset, which you can run using t
 In the first query below, we are looking for nodes in the network like the node 'Amsterdam'. This is specified by defining that you are looking for a Thing named "City", but you also know (for 90%) that this might be called, or is in the same context as, "Place". Then "Amsterdam" should be a property of this class defined by the property name "name", or another keyword like "identifier".
 Beacons and certainty values will then be returned.
 
-```
+```graphql
 {
   Network{
     Fetch{
@@ -49,7 +49,7 @@ Introspection is about exploring what's available in different ontologies in the
 ### Network Introspect Things and Actions 
 The following query is an example when you want to know if there are any classes with properties in the Network which looks like "City" (or "Place") with the property "name" (or "identifier"). In this case, it will return class names, certainty values and its properties with the name and the certainty value.
 
-```
+```graphql
 {
   Network{
     Introspect{
@@ -86,7 +86,7 @@ The following query is an example when you want to know if there are any classes
 ### Introspect a beacon
 If you found a beacon in for example the Fetch query, you can query its ontology schema. This function will return the class name and the certainty of the class names that match with the beacon, and also for the properties. The returned ontology names will always be in terms of your own defined semantic schema (ontology). 
 
-```
+```graphql
 {
   Network{
     Introspect{
