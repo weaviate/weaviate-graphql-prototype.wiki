@@ -1,3 +1,3 @@
-Welcome to the weaviate-graphql-prototype wiki!
+# THIS WIKI IS DEPRECATED
 
-Use the menu on the right side to navigate through the GraphQL definitions for Weaviate.
+MOVED TO: https://github.com/creativesoftwarefdn/weaviate/tree/develop/docs
