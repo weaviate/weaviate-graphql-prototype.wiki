@@ -1,3 +1,3 @@
 # THIS WIKI IS DEPRECATED
 
-MOVED TO: https://github.com/creativesoftwarefdn/weaviate/tree/develop/docs
+MOVED TO: https://github.com/creativesoftwarefdn/weaviate/tree/technical_design_document/docs
